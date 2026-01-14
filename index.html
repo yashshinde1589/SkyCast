@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="title">🌤 Weather App</h1>
+
+  <!-- Search -->
+  <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Enter city name">
+    <button onclick="getMainCityWeather()">Search</button>
+  </div>
+  <div class="history-btn">
+  <button onclick="openHistory()">📜 Search History</button>
+</div>
+
+
+  <!-- Main Weather Card -->
+  <div class="main-card" id="mainCard">
+    <h2>Search a city to see details</h2>
+  </div>
+
+  <h2 class="subtitle">🏙 Other Big Cities!</h2>
+  <!-- Filters -->
+<div class="filters">
+  <button onclick="filterCities('all')">🔄 All</button>
+  <button onclick="filterCities('Clear')">☀️ Clear</button>
+  <button onclick="filterCities('Clouds')">☁️ Cloudy</button>
+  <button onclick="filterCities('Rain')">🌧 Rainy</button>
+</div>
+
+
+  <!-- Horizontal Scroll Section -->
+  <div class="scroll-wrapper">
+    <div class="scroll-container" id="cityCards"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

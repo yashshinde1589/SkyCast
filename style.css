@@ -1,0 +1,133 @@
+/* ================== THEME VARIABLES ================== */
+:root {
+  --bg-gradient: linear-gradient(135deg, #74ebd5, #9face6);
+}
+
+/* ================== BASE ================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: var(--bg-gradient);
+  min-height: 100vh;
+  padding: 20px;
+  transition: background 0.8s ease;
+}
+
+/* ================== TITLE ================== */
+.title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 56px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: white;
+  text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* ================== SEARCH ================== */
+.search-box,
+.history-btn {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 220px;
+  border-radius: 5px;
+  border: none;
+}
+
+.search-box button,
+.history-btn button {
+  padding: 10px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: #222;
+  color: white;
+}
+
+.search-box button:hover,
+.history-btn button:hover {
+  background: #000;
+}
+
+/* ================== MAIN CARD ================== */
+.main-card {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  text-align: center;
+  max-width: 450px;
+  margin: auto;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+  transition: box-shadow 0.6s ease;
+}
+
+.details {
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+/* ================== FILTERS ================== */
+.subtitle {
+  text-align: center;
+  margin: 25px 0 10px;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.filters button {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.filters button:hover {
+  background: #333;
+  color: white;
+}
+
+/* ================== SCROLL ================== */
+.scroll-wrapper {
+  overflow-x: auto;
+  width: 100%;
+}
+
+.scroll-container {
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+  width: max-content;
+}
+
+.city-card {
+  width: 180px;
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  flex-shrink: 0;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+}
+
+/* Hide scrollbar */
+.scroll-wrapper::-webkit-scrollbar {
+  display: none;
+}
